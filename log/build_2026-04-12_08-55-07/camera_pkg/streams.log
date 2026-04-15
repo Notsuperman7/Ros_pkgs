@@ -1,0 +1,35 @@
+[1.500s] Invoking command in '/home/nour/ws25/src/camera_pkg': PS1=(yolo_env) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/nour/ws25/build/camera_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nour/ws25/install/camera_pkg/lib/python3.12/site-packages:/home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/ws25/install/camera_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages VIRTUAL_ENV_PROMPT=(yolo_env) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/camera_pkg build --build-base /home/nour/ws25/build/camera_pkg/build install --record /home/nour/ws25/build/camera_pkg/install.log --single-version-externally-managed install_data
+[1.694s] running egg_info
+[1.704s] creating ../../build/camera_pkg/camera_pkg.egg-info
+[1.705s] writing ../../build/camera_pkg/camera_pkg.egg-info/PKG-INFO
+[1.705s] writing dependency_links to ../../build/camera_pkg/camera_pkg.egg-info/dependency_links.txt
+[1.705s] writing entry points to ../../build/camera_pkg/camera_pkg.egg-info/entry_points.txt
+[1.705s] writing requirements to ../../build/camera_pkg/camera_pkg.egg-info/requires.txt
+[1.706s] writing top-level names to ../../build/camera_pkg/camera_pkg.egg-info/top_level.txt
+[1.706s] writing manifest file '../../build/camera_pkg/camera_pkg.egg-info/SOURCES.txt'
+[1.736s] reading manifest file '../../build/camera_pkg/camera_pkg.egg-info/SOURCES.txt'
+[1.737s] writing manifest file '../../build/camera_pkg/camera_pkg.egg-info/SOURCES.txt'
+[1.737s] running build
+[1.737s] running build_py
+[1.737s] creating /home/nour/ws25/build/camera_pkg/build/lib/camera_pkg
+[1.737s] copying camera_pkg/__init__.py -> /home/nour/ws25/build/camera_pkg/build/lib/camera_pkg
+[1.738s] copying camera_pkg/detector_node.py -> /home/nour/ws25/build/camera_pkg/build/lib/camera_pkg
+[1.739s] running install
+[1.742s] running install_lib
+[1.754s] creating /home/nour/ws25/install/camera_pkg/lib/python3.12/site-packages/camera_pkg
+[1.754s] copying /home/nour/ws25/build/camera_pkg/build/lib/camera_pkg/__init__.py -> /home/nour/ws25/install/camera_pkg/lib/python3.12/site-packages/camera_pkg
+[1.754s] copying /home/nour/ws25/build/camera_pkg/build/lib/camera_pkg/detector_node.py -> /home/nour/ws25/install/camera_pkg/lib/python3.12/site-packages/camera_pkg
+[1.754s] byte-compiling /home/nour/ws25/install/camera_pkg/lib/python3.12/site-packages/camera_pkg/__init__.py to __init__.cpython-312.pyc
+[1.755s] byte-compiling /home/nour/ws25/install/camera_pkg/lib/python3.12/site-packages/camera_pkg/detector_node.py to detector_node.cpython-312.pyc
+[1.755s] running install_data
+[1.756s] creating /home/nour/ws25/install/camera_pkg/share/ament_index/resource_index/packages
+[1.756s] copying resource/camera_pkg -> /home/nour/ws25/install/camera_pkg/share/ament_index/resource_index/packages
+[1.756s] copying package.xml -> /home/nour/ws25/install/camera_pkg/share/camera_pkg
+[1.756s] creating /home/nour/ws25/install/camera_pkg/share/camera_pkg/models
+[1.756s] copying models/best.pt -> /home/nour/ws25/install/camera_pkg/share/camera_pkg/models
+[1.796s] running install_egg_info
+[1.808s] Copying ../../build/camera_pkg/camera_pkg.egg-info to /home/nour/ws25/install/camera_pkg/lib/python3.12/site-packages/camera_pkg-0.0.0-py3.12.egg-info
+[1.808s] running install_scripts
+[1.832s] Installing detector_node script to /home/nour/ws25/install/camera_pkg/lib/camera_pkg
+[1.833s] writing list of installed files to '/home/nour/ws25/build/camera_pkg/install.log'
+[1.847s] Invoked command in '/home/nour/ws25/src/camera_pkg' returned '0': PS1=(yolo_env) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/nour/ws25/build/camera_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nour/ws25/install/camera_pkg/lib/python3.12/site-packages:/home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/ws25/install/camera_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages VIRTUAL_ENV_PROMPT=(yolo_env) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/camera_pkg build --build-base /home/nour/ws25/build/camera_pkg/build install --record /home/nour/ws25/build/camera_pkg/install.log --single-version-externally-managed install_data

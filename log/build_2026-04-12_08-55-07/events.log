@@ -1,0 +1,454 @@
+[0.000000] (-) TimerEvent: {}
+[0.000457] (-) JobUnselected: {'identifier': 'mobile_robot_sim'}
+[0.000481] (camera_interfaces) JobQueued: {'identifier': 'camera_interfaces', 'dependencies': OrderedDict()}
+[0.000497] (camera_pkg) JobQueued: {'identifier': 'camera_pkg', 'dependencies': OrderedDict({'camera_interfaces': '/home/nour/ws25/install/camera_interfaces'})}
+[0.001465] (camera_interfaces) JobStarted: {'identifier': 'camera_interfaces'}
+[0.023152] (camera_interfaces) JobProgress: {'identifier': 'camera_interfaces', 'progress': 'cmake'}
+[0.023989] (camera_interfaces) Command: {'cmd': ['/usr/bin/cmake', '/home/nour/ws25/src/camera_interfaces', '-DCMAKE_INSTALL_PREFIX=/home/nour/ws25/install/camera_interfaces'], 'cwd': '/home/nour/ws25/build/camera_interfaces', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'nour', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/nour/ws25/install/camera_interfaces/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/nour', 'OLDPWD': '/home/nour/ws25', 'ROS_PYTHON_VERSION': '3', 'PS1': '(yolo_env) \\[\\e]0;\\u@\\h: \\w\\a\\]${debian_chroot:+($debian_chroot)}\\[\\033[01;32m\\]\\u@\\h\\[\\033[00m\\]:\\[\\033[01;34m\\]\\w\\[\\033[00m\\]\\$', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/nour/ws25/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'nour', 'NAME': 'PC', 'WSL_INTEROP': '/run/WSL/360_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/home/nour/data_set/yolo_env/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/WindowsApps/MicrosoftCorporationII.WindowsSubsystemForLinux_2.6.3.0_x64__8wekyb3d8bbwe:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/MATLAB/R2024b/runtime/win64:/mnt/c/Program Files/MATLAB/R2024b/bin:/mnt/c/Program Files/Git/cmd:/mnt/d/program files/Putty/:/mnt/c/Users/Ashraf/AppData/Local/Microsoft/WindowsApps:/mnt/d/program files/Microsoft VS Code/bin:/mnt/c/msys64/ucrt64/bin:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000/', 'DISPLAY': ':0', 'LANG': 'C.UTF-8', 'VIRTUAL_ENV_PROMPT': '(yolo_env)', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/nour/ws25/install/camera_interfaces:/home/nour/ws25/install/mobile_robot_sim:/home/nour/ws25/install/camera_pkg:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'VIRTUAL_ENV': '/home/nour/data_set/yolo_env', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/nour/ws25/build/camera_interfaces', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages:/home/nour/ws25/install/camera_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/home/nour/ws25/install/camera_interfaces:/home/nour/ws25/install/mobile_robot_sim:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/nour/ws25/install/camera_pkg:/opt/ros/jazzy', 'WSLENV': ''}), 'shell': False}
+[0.100137] (-) TimerEvent: {}
+[0.200832] (-) TimerEvent: {}
+[0.301478] (-) TimerEvent: {}
+[0.402033] (-) TimerEvent: {}
+[0.502920] (-) TimerEvent: {}
+[0.603501] (-) TimerEvent: {}
+[0.697849] (camera_interfaces) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.703637] (-) TimerEvent: {}
+[0.804158] (-) TimerEvent: {}
+[0.904818] (-) TimerEvent: {}
+[1.005388] (-) TimerEvent: {}
+[1.105891] (-) TimerEvent: {}
+[1.206583] (-) TimerEvent: {}
+[1.307093] (-) TimerEvent: {}
+[1.407608] (-) TimerEvent: {}
+[1.508307] (-) TimerEvent: {}
+[1.608816] (-) TimerEvent: {}
+[1.709268] (-) TimerEvent: {}
+[1.809824] (-) TimerEvent: {}
+[1.910371] (-) TimerEvent: {}
+[2.010939] (-) TimerEvent: {}
+[2.111398] (-) TimerEvent: {}
+[2.212081] (-) TimerEvent: {}
+[2.312529] (-) TimerEvent: {}
+[2.413070] (-) TimerEvent: {}
+[2.513557] (-) TimerEvent: {}
+[2.590039] (camera_interfaces) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[2.613703] (-) TimerEvent: {}
+[2.714355] (-) TimerEvent: {}
+[2.814929] (-) TimerEvent: {}
+[2.915406] (-) TimerEvent: {}
+[3.015903] (-) TimerEvent: {}
+[3.116176] (-) TimerEvent: {}
+[3.216489] (-) TimerEvent: {}
+[3.316855] (-) TimerEvent: {}
+[3.417218] (-) TimerEvent: {}
+[3.517593] (-) TimerEvent: {}
+[3.618127] (-) TimerEvent: {}
+[3.718558] (-) TimerEvent: {}
+[3.819082] (-) TimerEvent: {}
+[3.919552] (-) TimerEvent: {}
+[3.936025] (camera_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[4.019696] (-) TimerEvent: {}
+[4.120287] (-) TimerEvent: {}
+[4.220691] (-) TimerEvent: {}
+[4.321186] (-) TimerEvent: {}
+[4.379007] (camera_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[4.388664] (camera_interfaces) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[4.389457] (camera_interfaces) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[4.391065] (camera_interfaces) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[4.421279] (-) TimerEvent: {}
+[4.521768] (-) TimerEvent: {}
+[4.611669] (camera_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[4.622112] (-) TimerEvent: {}
+[4.722674] (-) TimerEvent: {}
+[4.823120] (-) TimerEvent: {}
+[4.923425] (-) TimerEvent: {}
+[4.979429] (camera_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[4.987331] (camera_interfaces) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[4.987816] (camera_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[4.988271] (camera_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[5.023631] (-) TimerEvent: {}
+[5.073222] (camera_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[5.123852] (-) TimerEvent: {}
+[5.211801] (camera_interfaces) StdoutLine: {'line': b'-- Found Python3: /home/nour/data_set/yolo_env/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[5.223955] (-) TimerEvent: {}
+[5.324179] (-) TimerEvent: {}
+[5.364963] (camera_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[5.385718] (camera_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[5.424268] (-) TimerEvent: {}
+[5.524589] (-) TimerEvent: {}
+[5.625171] (-) TimerEvent: {}
+[5.725704] (-) TimerEvent: {}
+[5.826263] (-) TimerEvent: {}
+[5.926792] (-) TimerEvent: {}
+[6.002666] (camera_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[6.026974] (-) TimerEvent: {}
+[6.116072] (camera_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[6.127113] (-) TimerEvent: {}
+[6.132430] (camera_interfaces) StdoutLine: {'line': b'-- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[6.227230] (-) TimerEvent: {}
+[6.231672] (camera_interfaces) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[6.327336] (-) TimerEvent: {}
+[6.427662] (-) TimerEvent: {}
+[6.528077] (-) TimerEvent: {}
+[6.628332] (-) TimerEvent: {}
+[6.728652] (-) TimerEvent: {}
+[6.829041] (-) TimerEvent: {}
+[6.868937] (camera_interfaces) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[6.929147] (-) TimerEvent: {}
+[7.029473] (-) TimerEvent: {}
+[7.129862] (-) TimerEvent: {}
+[7.230215] (-) TimerEvent: {}
+[7.308765] (camera_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[7.330348] (-) TimerEvent: {}
+[7.430795] (-) TimerEvent: {}
+[7.531273] (-) TimerEvent: {}
+[7.631639] (-) TimerEvent: {}
+[7.732078] (-) TimerEvent: {}
+[7.832577] (-) TimerEvent: {}
+[7.933035] (-) TimerEvent: {}
+[8.033557] (-) TimerEvent: {}
+[8.134065] (-) TimerEvent: {}
+[8.204169] (camera_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[8.212570] (camera_interfaces) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[8.234119] (-) TimerEvent: {}
+[8.326883] (camera_interfaces) StdoutLine: {'line': b'-- Found PythonExtra: /home/nour/data_set/yolo_env/bin/python3  \n'}
+[8.334367] (-) TimerEvent: {}
+[8.434672] (-) TimerEvent: {}
+[8.534969] (-) TimerEvent: {}
+[8.635230] (-) TimerEvent: {}
+[8.736699] (-) TimerEvent: {}
+[8.837244] (-) TimerEvent: {}
+[8.949540] (-) TimerEvent: {}
+[9.050062] (-) TimerEvent: {}
+[9.096217] (camera_interfaces) StdoutLine: {'line': b'-- Found Python3: /home/nour/data_set/yolo_env/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[9.150173] (-) TimerEvent: {}
+[9.155352] (camera_interfaces) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[9.159761] (camera_interfaces) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[9.182967] (camera_interfaces) StdoutLine: {'line': b'-- Configuring done (9.1s)\n'}
+[9.242647] (camera_interfaces) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[9.250221] (-) TimerEvent: {}
+[9.253623] (camera_interfaces) StdoutLine: {'line': b'-- Build files have been written to: /home/nour/ws25/build/camera_interfaces\n'}
+[9.261690] (camera_interfaces) CommandEnded: {'returncode': 0}
+[9.262329] (camera_interfaces) JobProgress: {'identifier': 'camera_interfaces', 'progress': 'build'}
+[9.262896] (camera_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/nour/ws25/build/camera_interfaces', '--', '-j24', '-l24'], 'cwd': '/home/nour/ws25/build/camera_interfaces', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'nour', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/nour/ws25/install/camera_interfaces/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/nour', 'OLDPWD': '/home/nour/ws25', 'ROS_PYTHON_VERSION': '3', 'PS1': '(yolo_env) \\[\\e]0;\\u@\\h: \\w\\a\\]${debian_chroot:+($debian_chroot)}\\[\\033[01;32m\\]\\u@\\h\\[\\033[00m\\]:\\[\\033[01;34m\\]\\w\\[\\033[00m\\]\\$', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/nour/ws25/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'nour', 'NAME': 'PC', 'WSL_INTEROP': '/run/WSL/360_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/home/nour/data_set/yolo_env/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/WindowsApps/MicrosoftCorporationII.WindowsSubsystemForLinux_2.6.3.0_x64__8wekyb3d8bbwe:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/MATLAB/R2024b/runtime/win64:/mnt/c/Program Files/MATLAB/R2024b/bin:/mnt/c/Program Files/Git/cmd:/mnt/d/program files/Putty/:/mnt/c/Users/Ashraf/AppData/Local/Microsoft/WindowsApps:/mnt/d/program files/Microsoft VS Code/bin:/mnt/c/msys64/ucrt64/bin:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000/', 'DISPLAY': ':0', 'LANG': 'C.UTF-8', 'VIRTUAL_ENV_PROMPT': '(yolo_env)', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/nour/ws25/install/camera_interfaces:/home/nour/ws25/install/mobile_robot_sim:/home/nour/ws25/install/camera_pkg:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'VIRTUAL_ENV': '/home/nour/data_set/yolo_env', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/nour/ws25/build/camera_interfaces', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages:/home/nour/ws25/install/camera_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/home/nour/ws25/install/camera_interfaces:/home/nour/ws25/install/mobile_robot_sim:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/nour/ws25/install/camera_pkg:/opt/ros/jazzy', 'WSLENV': ''}), 'shell': False}
+[9.322383] (camera_interfaces) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating type hashes for ROS interfaces\x1b[0m\n'}
+[9.329074] (camera_interfaces) StdoutLine: {'line': b'[  2%] Built target ament_cmake_python_copy_camera_interfaces\n'}
+[9.350547] (-) TimerEvent: {}
+[9.450961] (-) TimerEvent: {}
+[9.510782] (camera_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[9.521884] (camera_interfaces) StdoutLine: {'line': b'creating camera_interfaces.egg-info\n'}
+[9.522153] (camera_interfaces) StdoutLine: {'line': b'writing camera_interfaces.egg-info/PKG-INFO\n'}
+[9.522661] (camera_interfaces) StdoutLine: {'line': b'writing dependency_links to camera_interfaces.egg-info/dependency_links.txt\n'}
+[9.523326] (camera_interfaces) StdoutLine: {'line': b'writing top-level names to camera_interfaces.egg-info/top_level.txt\n'}
+[9.523445] (camera_interfaces) StdoutLine: {'line': b"writing manifest file 'camera_interfaces.egg-info/SOURCES.txt'\n"}
+[9.523602] (camera_interfaces) StdoutLine: {'line': b'[  2%] Built target camera_interfaces__rosidl_generator_type_description\n'}
+[9.534737] (camera_interfaces) StdoutLine: {'line': b'[  4%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[9.545712] (camera_interfaces) StdoutLine: {'line': b'[  6%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[9.551220] (-) TimerEvent: {}
+[9.566349] (camera_interfaces) StdoutLine: {'line': b"reading manifest file 'camera_interfaces.egg-info/SOURCES.txt'\n"}
+[9.567268] (camera_interfaces) StdoutLine: {'line': b"writing manifest file 'camera_interfaces.egg-info/SOURCES.txt'\n"}
+[9.598077] (camera_interfaces) StdoutLine: {'line': b'[  6%] Built target ament_cmake_python_build_camera_interfaces_egg\n'}
+[9.651432] (-) TimerEvent: {}
+[9.751849] (-) TimerEvent: {}
+[9.816728] (camera_interfaces) StdoutLine: {'line': b'[  6%] Built target camera_interfaces__cpp\n'}
+[9.852128] (-) TimerEvent: {}
+[9.868045] (camera_interfaces) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/camera_interfaces__rosidl_generator_c.dir/rosidl_generator_c/camera_interfaces/msg/detail/detection__description.c.o\x1b[0m\n'}
+[9.868300] (camera_interfaces) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/camera_interfaces__rosidl_generator_c.dir/rosidl_generator_c/camera_interfaces/msg/detail/detection__functions.c.o\x1b[0m\n'}
+[9.868858] (camera_interfaces) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding C object CMakeFiles/camera_interfaces__rosidl_generator_c.dir/rosidl_generator_c/camera_interfaces/msg/detail/detection__type_support.c.o\x1b[0m\n'}
+[9.869027] (camera_interfaces) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding C object CMakeFiles/camera_interfaces__rosidl_generator_c.dir/rosidl_generator_c/camera_interfaces/msg/detail/detection_array__description.c.o\x1b[0m\n'}
+[9.871132] (camera_interfaces) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding C object CMakeFiles/camera_interfaces__rosidl_generator_c.dir/rosidl_generator_c/camera_interfaces/msg/detail/detection_array__type_support.c.o\x1b[0m\n'}
+[9.871375] (camera_interfaces) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object CMakeFiles/camera_interfaces__rosidl_generator_c.dir/rosidl_generator_c/camera_interfaces/msg/detail/detection_array__functions.c.o\x1b[0m\n'}
+[9.950887] (camera_interfaces) StdoutLine: {'line': b'[ 22%] \x1b[32m\x1b[1mLinking C shared library libcamera_interfaces__rosidl_generator_c.so\x1b[0m\n'}
+[9.952214] (-) TimerEvent: {}
+[10.052535] (-) TimerEvent: {}
+[10.153179] (-) TimerEvent: {}
+[10.253729] (-) TimerEvent: {}
+[10.265365] (camera_interfaces) StdoutLine: {'line': b'[ 22%] Built target camera_interfaces__rosidl_generator_c\n'}
+[10.278654] (camera_interfaces) StdoutLine: {'line': b'[ 25%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[10.278883] (camera_interfaces) StdoutLine: {'line': b'[ 27%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[10.279133] (camera_interfaces) StdoutLine: {'line': b'[ 29%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[10.281185] (camera_interfaces) StdoutLine: {'line': b'[ 31%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[10.281353] (camera_interfaces) StdoutLine: {'line': b'[ 34%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[10.284443] (camera_interfaces) StdoutLine: {'line': b'[ 36%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[10.353967] (-) TimerEvent: {}
+[10.454585] (-) TimerEvent: {}
+[10.555257] (-) TimerEvent: {}
+[10.583638] (camera_interfaces) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/camera_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/camera_interfaces/msg/detection__type_support.cpp.o\x1b[0m\n'}
+[10.587684] (camera_interfaces) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/camera_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/camera_interfaces/msg/detection_array__type_support.cpp.o\x1b[0m\n'}
+[10.593393] (camera_interfaces) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/camera_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/camera_interfaces/msg/detection__type_support.cpp.o\x1b[0m\n'}
+[10.593808] (camera_interfaces) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/camera_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/camera_interfaces/msg/detection_array__type_support.cpp.o\x1b[0m\n'}
+[10.619894] (camera_interfaces) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding C object CMakeFiles/camera_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/camera_interfaces/msg/detail/detection__type_support.c.o\x1b[0m\n'}
+[10.620718] (camera_interfaces) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding C object CMakeFiles/camera_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/camera_interfaces/msg/detail/detection_array__type_support.c.o\x1b[0m\n'}
+[10.621575] (camera_interfaces) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding CXX object CMakeFiles/camera_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/camera_interfaces/msg/detail/detection__type_support.cpp.o\x1b[0m\n'}
+[10.626677] (camera_interfaces) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding CXX object CMakeFiles/camera_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/camera_interfaces/msg/detail/detection_array__type_support.cpp.o\x1b[0m\n'}
+[10.652192] (camera_interfaces) StdoutLine: {'line': b'[ 56%] \x1b[32m\x1b[1mLinking CXX shared library libcamera_interfaces__rosidl_typesupport_c.so\x1b[0m\n'}
+[10.655571] (-) TimerEvent: {}
+[10.668531] (camera_interfaces) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding CXX object CMakeFiles/camera_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/camera_interfaces/msg/detail/dds_fastrtps/detection__type_support.cpp.o\x1b[0m\n'}
+[10.668768] (camera_interfaces) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding CXX object CMakeFiles/camera_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/camera_interfaces/msg/detail/dds_fastrtps/detection_array__type_support.cpp.o\x1b[0m\n'}
+[10.680913] (camera_interfaces) StdoutLine: {'line': b'[ 63%] \x1b[32mBuilding CXX object CMakeFiles/camera_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/camera_interfaces/msg/detail/detection_array__type_support_c.cpp.o\x1b[0m\n'}
+[10.681407] (camera_interfaces) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding CXX object CMakeFiles/camera_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/camera_interfaces/msg/detail/detection__type_support_c.cpp.o\x1b[0m\n'}
+[10.681576] (camera_interfaces) StdoutLine: {'line': b'[ 68%] \x1b[32m\x1b[1mLinking C shared library libcamera_interfaces__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[10.755726] (-) TimerEvent: {}
+[10.856124] (-) TimerEvent: {}
+[10.916975] (camera_interfaces) StdoutLine: {'line': b'[ 68%] Built target camera_interfaces__rosidl_typesupport_c\n'}
+[10.929019] (camera_interfaces) StdoutLine: {'line': b'[ 68%] Built target camera_interfaces__rosidl_typesupport_introspection_c\n'}
+[10.956447] (-) TimerEvent: {}
+[11.055783] (camera_interfaces) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX shared library libcamera_interfaces__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[11.056651] (-) TimerEvent: {}
+[11.113807] (camera_interfaces) StdoutLine: {'line': b'[ 72%] \x1b[32m\x1b[1mLinking CXX shared library libcamera_interfaces__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[11.156819] (-) TimerEvent: {}
+[11.206973] (camera_interfaces) StdoutLine: {'line': b'[ 72%] Built target camera_interfaces__rosidl_typesupport_cpp\n'}
+[11.257131] (-) TimerEvent: {}
+[11.259463] (camera_interfaces) StdoutLine: {'line': b'[ 72%] Built target camera_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[11.260721] (camera_interfaces) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX shared library libcamera_interfaces__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[11.281881] (camera_interfaces) StdoutLine: {'line': b'[ 77%] \x1b[32m\x1b[1mLinking CXX shared library libcamera_interfaces__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[11.357308] (-) TimerEvent: {}
+[11.448162] (camera_interfaces) StdoutLine: {'line': b'[ 77%] Built target camera_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[11.457565] (-) TimerEvent: {}
+[11.475092] (camera_interfaces) StdoutLine: {'line': b'[ 77%] Built target camera_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[11.493363] (camera_interfaces) StdoutLine: {'line': b'[ 77%] Built target camera_interfaces\n'}
+[11.509879] (camera_interfaces) StdoutLine: {'line': b'[ 79%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[11.557665] (-) TimerEvent: {}
+[11.657966] (-) TimerEvent: {}
+[11.758232] (-) TimerEvent: {}
+[11.804332] (camera_interfaces) StdoutLine: {'line': b'[ 79%] Built target camera_interfaces__py\n'}
+[11.821784] (camera_interfaces) StdoutLine: {'line': b'[ 81%] \x1b[32mBuilding C object CMakeFiles/camera_interfaces__rosidl_generator_py.dir/rosidl_generator_py/camera_interfaces/msg/_detection_s.c.o\x1b[0m\n'}
+[11.821974] (camera_interfaces) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding C object CMakeFiles/camera_interfaces__rosidl_generator_py.dir/rosidl_generator_py/camera_interfaces/msg/_detection_array_s.c.o\x1b[0m\n'}
+[11.858355] (-) TimerEvent: {}
+[11.958671] (-) TimerEvent: {}
+[12.014206] (camera_interfaces) StdoutLine: {'line': b'[ 86%] \x1b[32m\x1b[1mLinking C shared library libcamera_interfaces__rosidl_generator_py.so\x1b[0m\n'}
+[12.058826] (-) TimerEvent: {}
+[12.127992] (camera_interfaces) StdoutLine: {'line': b'[ 86%] Built target camera_interfaces__rosidl_generator_py\n'}
+[12.151968] (camera_interfaces) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/camera_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/camera_interfaces/_camera_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[12.152143] (camera_interfaces) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/camera_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/camera_interfaces/_camera_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[12.152653] (camera_interfaces) StdoutLine: {'line': b'[ 93%] \x1b[32mBuilding C object CMakeFiles/camera_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/camera_interfaces/_camera_interfaces_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[12.158983] (-) TimerEvent: {}
+[12.245724] (camera_interfaces) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/camera_interfaces/camera_interfaces_s__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[12.245915] (camera_interfaces) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/camera_interfaces/camera_interfaces_s__rosidl_typesupport_c.so\x1b[0m\n'}
+[12.245982] (camera_interfaces) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/camera_interfaces/camera_interfaces_s__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[12.259184] (-) TimerEvent: {}
+[12.359493] (-) TimerEvent: {}
+[12.368464] (camera_interfaces) StdoutLine: {'line': b'[100%] Built target camera_interfaces_s__rosidl_typesupport_introspection_c\n'}
+[12.368757] (camera_interfaces) StdoutLine: {'line': b'[100%] Built target camera_interfaces_s__rosidl_typesupport_c\n'}
+[12.439764] (camera_interfaces) StdoutLine: {'line': b'[100%] Built target camera_interfaces_s__rosidl_typesupport_fastrtps_c\n'}
+[12.459618] (-) TimerEvent: {}
+[12.461853] (camera_interfaces) CommandEnded: {'returncode': 0}
+[12.463590] (camera_interfaces) JobProgress: {'identifier': 'camera_interfaces', 'progress': 'install'}
+[12.485064] (camera_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/nour/ws25/build/camera_interfaces'], 'cwd': '/home/nour/ws25/build/camera_interfaces', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'nour', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/nour/ws25/install/camera_interfaces/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/nour', 'OLDPWD': '/home/nour/ws25', 'ROS_PYTHON_VERSION': '3', 'PS1': '(yolo_env) \\[\\e]0;\\u@\\h: \\w\\a\\]${debian_chroot:+($debian_chroot)}\\[\\033[01;32m\\]\\u@\\h\\[\\033[00m\\]:\\[\\033[01;34m\\]\\w\\[\\033[00m\\]\\$', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/nour/ws25/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'nour', 'NAME': 'PC', 'WSL_INTEROP': '/run/WSL/360_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/home/nour/data_set/yolo_env/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/WindowsApps/MicrosoftCorporationII.WindowsSubsystemForLinux_2.6.3.0_x64__8wekyb3d8bbwe:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/MATLAB/R2024b/runtime/win64:/mnt/c/Program Files/MATLAB/R2024b/bin:/mnt/c/Program Files/Git/cmd:/mnt/d/program files/Putty/:/mnt/c/Users/Ashraf/AppData/Local/Microsoft/WindowsApps:/mnt/d/program files/Microsoft VS Code/bin:/mnt/c/msys64/ucrt64/bin:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000/', 'DISPLAY': ':0', 'LANG': 'C.UTF-8', 'VIRTUAL_ENV_PROMPT': '(yolo_env)', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/nour/ws25/install/camera_interfaces:/home/nour/ws25/install/mobile_robot_sim:/home/nour/ws25/install/camera_pkg:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'VIRTUAL_ENV': '/home/nour/data_set/yolo_env', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/nour/ws25/build/camera_interfaces', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages:/home/nour/ws25/install/camera_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/home/nour/ws25/install/camera_interfaces:/home/nour/ws25/install/mobile_robot_sim:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/nour/ws25/install/camera_pkg:/opt/ros/jazzy', 'WSLENV': ''}), 'shell': False}
+[12.499714] (camera_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[12.501140] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/ament_index/resource_index/rosidl_interfaces/camera_interfaces\n'}
+[12.501815] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/msg/Detection.json\n'}
+[12.502129] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/msg/DetectionArray.json\n'}
+[12.502655] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces\n'}
+[12.503609] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg\n'}
+[12.503803] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detection.h\n'}
+[12.504203] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail\n'}
+[12.504491] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection__functions.h\n'}
+[12.504777] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection__type_support.c\n'}
+[12.504955] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection_array__struct.h\n'}
+[12.505041] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection_array__type_support.c\n'}
+[12.505196] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection_array__type_support.h\n'}
+[12.505281] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection_array__functions.h\n'}
+[12.505643] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection_array__description.c\n'}
+[12.505863] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection__description.c\n'}
+[12.506367] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection__struct.h\n'}
+[12.506563] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection_array__functions.c\n'}
+[12.506887] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection__functions.c\n'}
+[12.507039] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection__type_support.h\n'}
+[12.507214] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[12.507362] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detection_array.h\n'}
+[12.507452] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/environment/library_path.sh\n'}
+[12.507893] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/environment/library_path.dsv\n'}
+[12.508094] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/lib/libcamera_interfaces__rosidl_generator_c.so\n'}
+[12.508168] (camera_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/nour/ws25/install/camera_interfaces/lib/libcamera_interfaces__rosidl_generator_c.so" to ""\n'}
+[12.508235] (camera_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces\n'}
+[12.508299] (camera_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg\n'}
+[12.508360] (camera_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail\n'}
+[12.508493] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection_array__rosidl_typesupport_fastrtps_c.h\n'}
+[12.508913] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection__rosidl_typesupport_fastrtps_c.h\n'}
+[12.509090] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[12.509209] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/lib/libcamera_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[12.509306] (camera_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/nour/ws25/install/camera_interfaces/lib/libcamera_interfaces__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[12.509438] (camera_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces\n'}
+[12.509539] (camera_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg\n'}
+[12.509632] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[12.509776] (camera_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail\n'}
+[12.510230] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection__type_support.c\n'}
+[12.510444] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection__rosidl_typesupport_introspection_c.h\n'}
+[12.510597] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection_array__type_support.c\n'}
+[12.510665] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection_array__rosidl_typesupport_introspection_c.h\n'}
+[12.510863] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/lib/libcamera_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[12.511013] (camera_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/nour/ws25/install/camera_interfaces/lib/libcamera_interfaces__rosidl_typesupport_introspection_c.so" to ""\n'}
+[12.511277] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/lib/libcamera_interfaces__rosidl_typesupport_c.so\n'}
+[12.511398] (camera_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/nour/ws25/install/camera_interfaces/lib/libcamera_interfaces__rosidl_typesupport_c.so" to ""\n'}
+[12.511506] (camera_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces\n'}
+[12.511678] (camera_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg\n'}
+[12.511762] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detection_array.hpp\n'}
+[12.511818] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detection.hpp\n'}
+[12.511897] (camera_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail\n'}
+[12.512027] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection_array__type_support.hpp\n'}
+[12.512140] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection__traits.hpp\n'}
+[12.512199] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection_array__traits.hpp\n'}
+[12.512321] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection_array__struct.hpp\n'}
+[12.512407] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection__type_support.hpp\n'}
+[12.512486] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection_array__builder.hpp\n'}
+[12.512582] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection__builder.hpp\n'}
+[12.512641] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection__struct.hpp\n'}
+[12.512771] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[12.512864] (camera_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces\n'}
+[12.512934] (camera_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg\n'}
+[12.513059] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[12.513201] (camera_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail\n'}
+[12.513354] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[12.513497] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/dds_fastrtps\n'}
+[12.513698] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection_array__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[12.513902] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/lib/libcamera_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[12.514150] (camera_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/nour/ws25/install/camera_interfaces/lib/libcamera_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[12.514216] (camera_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces\n'}
+[12.514265] (camera_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg\n'}
+[12.514323] (camera_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail\n'}
+[12.514389] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection__rosidl_typesupport_introspection_cpp.hpp\n'}
+[12.514439] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection__type_support.cpp\n'}
+[12.514538] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection_array__type_support.cpp\n'}
+[12.514590] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/include/camera_interfaces/camera_interfaces/msg/detail/detection_array__rosidl_typesupport_introspection_cpp.hpp\n'}
+[12.514638] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/lib/libcamera_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[12.514681] (camera_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/nour/ws25/install/camera_interfaces/lib/libcamera_interfaces__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[12.514790] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/lib/libcamera_interfaces__rosidl_typesupport_cpp.so\n'}
+[12.514889] (camera_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/nour/ws25/install/camera_interfaces/lib/libcamera_interfaces__rosidl_typesupport_cpp.so" to ""\n'}
+[12.515006] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/environment/pythonpath.sh\n'}
+[12.515147] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/environment/pythonpath.dsv\n'}
+[12.515279] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages/camera_interfaces-0.0.0-py3.12.egg-info\n'}
+[12.515409] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages/camera_interfaces-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[12.515541] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages/camera_interfaces-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[12.515800] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages/camera_interfaces-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[12.515918] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages/camera_interfaces-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[12.515991] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages/camera_interfaces\n'}
+[12.516039] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages/camera_interfaces/_camera_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[12.516134] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages/camera_interfaces/camera_interfaces_s__rosidl_typesupport_fastrtps_c.so\n'}
+[12.516243] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages/camera_interfaces/_camera_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[12.516337] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages/camera_interfaces/camera_interfaces_s__rosidl_typesupport_c.so\n'}
+[12.516388] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages/camera_interfaces/__init__.py\n'}
+[12.516499] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages/camera_interfaces/_camera_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[12.516616] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages/camera_interfaces/camera_interfaces_s__rosidl_typesupport_introspection_c.so\n'}
+[12.516850] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages/camera_interfaces/msg\n'}
+[12.516912] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages/camera_interfaces/msg/_detection_s.c\n'}
+[12.516959] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages/camera_interfaces/msg/_detection.py\n'}
+[12.517000] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages/camera_interfaces/msg/__init__.py\n'}
+[12.517041] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages/camera_interfaces/msg/_detection_array_s.c\n'}
+[12.517081] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages/camera_interfaces/msg/_detection_array.py\n'}
+[12.559686] (-) TimerEvent: {}
+[12.562740] (camera_interfaces) StdoutLine: {'line': b"Listing '/home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages/camera_interfaces'...\n"}
+[12.563053] (camera_interfaces) StdoutLine: {'line': b"Compiling '/home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages/camera_interfaces/__init__.py'...\n"}
+[12.563119] (camera_interfaces) StdoutLine: {'line': b"Listing '/home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages/camera_interfaces/msg'...\n"}
+[12.563169] (camera_interfaces) StdoutLine: {'line': b"Compiling '/home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages/camera_interfaces/msg/__init__.py'...\n"}
+[12.563214] (camera_interfaces) StdoutLine: {'line': b"Compiling '/home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages/camera_interfaces/msg/_detection.py'...\n"}
+[12.563276] (camera_interfaces) StdoutLine: {'line': b"Compiling '/home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages/camera_interfaces/msg/_detection_array.py'...\n"}
+[12.569680] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages/camera_interfaces/camera_interfaces_s__rosidl_typesupport_fastrtps_c.so\n'}
+[12.569941] (camera_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages/camera_interfaces/camera_interfaces_s__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[12.570117] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages/camera_interfaces/camera_interfaces_s__rosidl_typesupport_introspection_c.so\n'}
+[12.570339] (camera_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages/camera_interfaces/camera_interfaces_s__rosidl_typesupport_introspection_c.so" to ""\n'}
+[12.570630] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages/camera_interfaces/camera_interfaces_s__rosidl_typesupport_c.so\n'}
+[12.570819] (camera_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages/camera_interfaces/camera_interfaces_s__rosidl_typesupport_c.so" to ""\n'}
+[12.570994] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/lib/libcamera_interfaces__rosidl_generator_py.so\n'}
+[12.571170] (camera_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/nour/ws25/install/camera_interfaces/lib/libcamera_interfaces__rosidl_generator_py.so" to ""\n'}
+[12.571258] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/msg/Detection.idl\n'}
+[12.571448] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/msg/DetectionArray.idl\n'}
+[12.571524] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/msg/Detection.msg\n'}
+[12.571646] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/msg/DetectionArray.msg\n'}
+[12.571812] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/ament_index/resource_index/package_run_dependencies/camera_interfaces\n'}
+[12.572075] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/ament_index/resource_index/parent_prefix_path/camera_interfaces\n'}
+[12.572229] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/environment/ament_prefix_path.sh\n'}
+[12.572385] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/environment/ament_prefix_path.dsv\n'}
+[12.572550] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/environment/path.sh\n'}
+[12.572615] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/environment/path.dsv\n'}
+[12.572755] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/local_setup.bash\n'}
+[12.572824] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/local_setup.sh\n'}
+[12.572994] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/local_setup.zsh\n'}
+[12.573064] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/local_setup.dsv\n'}
+[12.573171] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/package.dsv\n'}
+[12.573320] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/ament_index/resource_index/packages/camera_interfaces\n'}
+[12.573548] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/cmake/export_camera_interfaces__rosidl_generator_cExport.cmake\n'}
+[12.573711] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/cmake/export_camera_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[12.573891] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/cmake/export_camera_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[12.574051] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/cmake/export_camera_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[12.574306] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/cmake/camera_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[12.574561] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/cmake/camera_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[12.574803] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/cmake/camera_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[12.575017] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/cmake/camera_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[12.575218] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/cmake/export_camera_interfaces__rosidl_generator_cppExport.cmake\n'}
+[12.575446] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/cmake/export_camera_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[12.575570] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/cmake/export_camera_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[12.575710] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/cmake/camera_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[12.575897] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/cmake/camera_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[12.576017] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/cmake/camera_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[12.576147] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/cmake/camera_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[12.576269] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/cmake/export_camera_interfaces__rosidl_generator_pyExport.cmake\n'}
+[12.576382] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/cmake/export_camera_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[12.576612] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[12.576727] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[12.576857] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[12.576986] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[12.577178] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[12.577281] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[12.577493] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[12.577566] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/cmake/camera_interfacesConfig.cmake\n'}
+[12.577616] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/cmake/camera_interfacesConfig-version.cmake\n'}
+[12.577655] (camera_interfaces) StdoutLine: {'line': b'-- Installing: /home/nour/ws25/install/camera_interfaces/share/camera_interfaces/package.xml\n'}
+[12.579412] (camera_interfaces) CommandEnded: {'returncode': 0}
+[12.607369] (camera_interfaces) JobEnded: {'identifier': 'camera_interfaces', 'rc': 0}
+[12.608250] (camera_pkg) JobStarted: {'identifier': 'camera_pkg'}
+[12.659793] (-) TimerEvent: {}
+[12.760339] (-) TimerEvent: {}
+[12.860973] (-) TimerEvent: {}
+[12.961559] (-) TimerEvent: {}
+[13.062041] (-) TimerEvent: {}
+[13.162289] (-) TimerEvent: {}
+[13.262571] (-) TimerEvent: {}
+[13.362864] (-) TimerEvent: {}
+[13.463106] (-) TimerEvent: {}
+[13.563511] (-) TimerEvent: {}
+[13.664032] (-) TimerEvent: {}
+[13.764405] (-) TimerEvent: {}
+[13.864751] (-) TimerEvent: {}
+[13.965021] (-) TimerEvent: {}
+[14.065303] (-) TimerEvent: {}
+[14.107560] (camera_pkg) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/camera_pkg', 'build', '--build-base', '/home/nour/ws25/build/camera_pkg/build', 'install', '--record', '/home/nour/ws25/build/camera_pkg/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/nour/ws25/src/camera_pkg', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'nour', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/nour/ws25/install/camera_interfaces/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/nour', 'OLDPWD': '/home/nour/ws25', 'ROS_PYTHON_VERSION': '3', 'PS1': '(yolo_env) \\[\\e]0;\\u@\\h: \\w\\a\\]${debian_chroot:+($debian_chroot)}\\[\\033[01;32m\\]\\u@\\h\\[\\033[00m\\]:\\[\\033[01;34m\\]\\w\\[\\033[00m\\]\\$', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/nour/ws25/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'nour', 'NAME': 'PC', 'WSL_INTEROP': '/run/WSL/360_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/home/nour/data_set/yolo_env/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/WindowsApps/MicrosoftCorporationII.WindowsSubsystemForLinux_2.6.3.0_x64__8wekyb3d8bbwe:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/MATLAB/R2024b/runtime/win64:/mnt/c/Program Files/MATLAB/R2024b/bin:/mnt/c/Program Files/Git/cmd:/mnt/d/program files/Putty/:/mnt/c/Users/Ashraf/AppData/Local/Microsoft/WindowsApps:/mnt/d/program files/Microsoft VS Code/bin:/mnt/c/msys64/ucrt64/bin:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000/', 'DISPLAY': ':0', 'LANG': 'C.UTF-8', 'VIRTUAL_ENV_PROMPT': '(yolo_env)', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/nour/ws25/install/camera_interfaces:/home/nour/ws25/install/mobile_robot_sim:/home/nour/ws25/install/camera_pkg:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'VIRTUAL_ENV': '/home/nour/data_set/yolo_env', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/nour/ws25/build/camera_pkg', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/nour/ws25/build/camera_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nour/ws25/install/camera_pkg/lib/python3.12/site-packages:/home/nour/ws25/install/camera_interfaces/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/data_set/yolo_env/lib/python3.12/site-packages:/home/nour/ws25/install/camera_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/home/nour/ws25/install/camera_interfaces:/home/nour/ws25/install/mobile_robot_sim:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor', 'WSLENV': ''}, 'shell': False}
+[14.165479] (-) TimerEvent: {}
+[14.265738] (-) TimerEvent: {}
+[14.302047] (camera_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[14.312695] (camera_pkg) StdoutLine: {'line': b'creating ../../build/camera_pkg/camera_pkg.egg-info\n'}
+[14.312835] (camera_pkg) StdoutLine: {'line': b'writing ../../build/camera_pkg/camera_pkg.egg-info/PKG-INFO\n'}
+[14.313231] (camera_pkg) StdoutLine: {'line': b'writing dependency_links to ../../build/camera_pkg/camera_pkg.egg-info/dependency_links.txt\n'}
+[14.313395] (camera_pkg) StdoutLine: {'line': b'writing entry points to ../../build/camera_pkg/camera_pkg.egg-info/entry_points.txt\n'}
+[14.313538] (camera_pkg) StdoutLine: {'line': b'writing requirements to ../../build/camera_pkg/camera_pkg.egg-info/requires.txt\n'}
+[14.313926] (camera_pkg) StdoutLine: {'line': b'writing top-level names to ../../build/camera_pkg/camera_pkg.egg-info/top_level.txt\n'}
+[14.314162] (camera_pkg) StdoutLine: {'line': b"writing manifest file '../../build/camera_pkg/camera_pkg.egg-info/SOURCES.txt'\n"}
+[14.344299] (camera_pkg) StdoutLine: {'line': b"reading manifest file '../../build/camera_pkg/camera_pkg.egg-info/SOURCES.txt'\n"}
+[14.344998] (camera_pkg) StdoutLine: {'line': b"writing manifest file '../../build/camera_pkg/camera_pkg.egg-info/SOURCES.txt'\n"}
+[14.345102] (camera_pkg) StdoutLine: {'line': b'running build\n'}
+[14.345150] (camera_pkg) StdoutLine: {'line': b'running build_py\n'}
+[14.345288] (camera_pkg) StdoutLine: {'line': b'creating /home/nour/ws25/build/camera_pkg/build/lib/camera_pkg\n'}
+[14.345562] (camera_pkg) StdoutLine: {'line': b'copying camera_pkg/__init__.py -> /home/nour/ws25/build/camera_pkg/build/lib/camera_pkg\n'}
+[14.345746] (camera_pkg) StdoutLine: {'line': b'copying camera_pkg/detector_node.py -> /home/nour/ws25/build/camera_pkg/build/lib/camera_pkg\n'}
+[14.346684] (camera_pkg) StdoutLine: {'line': b'running install\n'}
+[14.350217] (camera_pkg) StdoutLine: {'line': b'running install_lib\n'}
+[14.361877] (camera_pkg) StdoutLine: {'line': b'creating /home/nour/ws25/install/camera_pkg/lib/python3.12/site-packages/camera_pkg\n'}
+[14.362017] (camera_pkg) StdoutLine: {'line': b'copying /home/nour/ws25/build/camera_pkg/build/lib/camera_pkg/__init__.py -> /home/nour/ws25/install/camera_pkg/lib/python3.12/site-packages/camera_pkg\n'}
+[14.362117] (camera_pkg) StdoutLine: {'line': b'copying /home/nour/ws25/build/camera_pkg/build/lib/camera_pkg/detector_node.py -> /home/nour/ws25/install/camera_pkg/lib/python3.12/site-packages/camera_pkg\n'}
+[14.362466] (camera_pkg) StdoutLine: {'line': b'byte-compiling /home/nour/ws25/install/camera_pkg/lib/python3.12/site-packages/camera_pkg/__init__.py to __init__.cpython-312.pyc\n'}
+[14.362715] (camera_pkg) StdoutLine: {'line': b'byte-compiling /home/nour/ws25/install/camera_pkg/lib/python3.12/site-packages/camera_pkg/detector_node.py to detector_node.cpython-312.pyc\n'}
+[14.363639] (camera_pkg) StdoutLine: {'line': b'running install_data\n'}
+[14.363734] (camera_pkg) StdoutLine: {'line': b'creating /home/nour/ws25/install/camera_pkg/share/ament_index/resource_index/packages\n'}
+[14.364048] (camera_pkg) StdoutLine: {'line': b'copying resource/camera_pkg -> /home/nour/ws25/install/camera_pkg/share/ament_index/resource_index/packages\n'}
+[14.364210] (camera_pkg) StdoutLine: {'line': b'copying package.xml -> /home/nour/ws25/install/camera_pkg/share/camera_pkg\n'}
+[14.364348] (camera_pkg) StdoutLine: {'line': b'creating /home/nour/ws25/install/camera_pkg/share/camera_pkg/models\n'}
+[14.364486] (camera_pkg) StdoutLine: {'line': b'copying models/best.pt -> /home/nour/ws25/install/camera_pkg/share/camera_pkg/models\n'}
+[14.365814] (-) TimerEvent: {}
+[14.403836] (camera_pkg) StdoutLine: {'line': b'running install_egg_info\n'}
+[14.415963] (camera_pkg) StdoutLine: {'line': b'Copying ../../build/camera_pkg/camera_pkg.egg-info to /home/nour/ws25/install/camera_pkg/lib/python3.12/site-packages/camera_pkg-0.0.0-py3.12.egg-info\n'}
+[14.416550] (camera_pkg) StdoutLine: {'line': b'running install_scripts\n'}
+[14.440376] (camera_pkg) StdoutLine: {'line': b'Installing detector_node script to /home/nour/ws25/install/camera_pkg/lib/camera_pkg\n'}
+[14.440740] (camera_pkg) StdoutLine: {'line': b"writing list of installed files to '/home/nour/ws25/build/camera_pkg/install.log'\n"}
+[14.454813] (camera_pkg) CommandEnded: {'returncode': 0}
+[14.459648] (camera_pkg) JobEnded: {'identifier': 'camera_pkg', 'rc': 0}
+[14.460581] (-) EventReactorShutdown: {}

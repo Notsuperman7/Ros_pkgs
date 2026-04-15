@@ -1,0 +1,7 @@
+{
+  "package_name": "camera_interfaces",
+  "non_idl_tuples": [
+    "/home/nour/ws25/src/camera_interfaces:msg/Detection.msg",
+    "/home/nour/ws25/src/camera_interfaces:msg/DetectionArray.msg"
+  ]
+}

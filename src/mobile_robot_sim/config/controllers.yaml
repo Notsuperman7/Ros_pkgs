@@ -1,0 +1,131 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 50  # Hz
+    
+    # Controller types
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    mecanum_drive_controller:
+      type: mecanum_drive_controller/MecanumDriveController
+    
+    diff_drive_controller:
+      type: diff_drive_controller/DiffDriveController
+    
+    arm_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+    
+    gripper_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+    
+    # Optional controllers - added to manager
+    forward_position_controller:
+      type: forward_command_controller/ForwardCommandController
+    
+    forward_velocity_controller:
+      type: forward_command_controller/ForwardCommandController
+
+# Differential Drive Controller for Wheels
+#
+#    
+mecanum_drive_controller:
+  ros__parameters:
+    front_left_wheel_command_joint_name: FL_Wheel_Joint
+    front_right_wheel_command_joint_name: FR_Wheel_Joint
+    rear_right_wheel_command_joint_name: BR_Wheel_Joint
+    rear_left_wheel_command_joint_name: BL_Wheel_Joint
+
+    kinematics:
+      wheels_radius: 0.05
+      sum_of_robot_center_projection_on_X_Y_axis: 0.2773
+
+    base_frame_id: base_link
+    odom_frame_id: odom
+    enable_odom_tf: true
+    reference_timeout: 0.5
+
+    pose_covariance_diagonal: [0.001, 0.001, 0.001, 0.001, 0.001, 0.01]
+    twist_covariance_diagonal: [0.001, 0.001, 0.001, 0.001, 0.001, 0.01]
+
+# Arm Controller
+arm_controller:
+  ros__parameters:
+    joints:
+      - Arm_Joint
+    
+    command_interfaces:
+      - position
+    
+    state_interfaces:
+      - position
+      - velocity
+    
+    state_publish_rate: 50.0
+    action_monitor_rate: 20.0
+    allow_partial_joints_goal: false
+    
+    constraints:
+      stopped_velocity_tolerance: 0.01
+      goal_time: 0.5
+      
+    Arm_Joint:
+      trajectory: 0.05
+      goal: 0.03
+
+# Gripper Controller
+gripper_controller:
+  ros__parameters:
+    joints:
+      - R1_Gripper_Joint
+      - R2_Gripper_Joint
+      - L1_Gripper_Joint
+      - L2_Gripper_Joint
+    
+    command_interfaces:
+      - position
+    
+    state_interfaces:
+      - position
+      - velocity
+    
+    state_publish_rate: 50.0
+    action_monitor_rate: 20.0
+    allow_partial_joints_goal: true
+    
+    constraints:
+      stopped_velocity_tolerance: 0.01
+      goal_time: 0.5
+      
+    R1_Gripper_Joint:
+      trajectory: 0.05
+      goal: 0.03
+    R2_Gripper_Joint:
+      trajectory: 0.05
+      goal: 0.03
+    L1_Gripper_Joint:
+      trajectory: 0.05
+      goal: 0.03
+    L2_Gripper_Joint:
+      trajectory: 0.05
+      goal: 0.03
+
+# Forward Position Controller for direct joint control
+forward_position_controller:
+  ros__parameters:
+    joints:
+      - Arm_Joint
+      - R1_Gripper_Joint
+      - R2_Gripper_Joint
+    interface_name: position
+
+# Velocity Controller for direct wheel control
+forward_velocity_controller:
+  ros__parameters:
+    joints:
+      - FR_Wheel_Joint
+      - FL_Wheel_Joint
+      - BR_Wheel_Joint
+      - BL_Wheel_Joint
+    interface_name: velocity
+
+
